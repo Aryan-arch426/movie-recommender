@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Cache directories
+.surprise_data/
+.matplotlib/
+.jupyter/
+.jupyter_data/
+.jupyter_runtime/
+.ipython/
+
+# Models
+models/*.pkl
+
+# Local attachments and downloaded MovieLens data
+.codex-attachments/
+/data/ml-100k/
+/data/ml-100k.zip
